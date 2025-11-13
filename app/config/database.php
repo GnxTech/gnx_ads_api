@@ -5,7 +5,7 @@ class Database {
     private $conn;
 
     // Configurações padrão (XAMPP → Postgres Docker)
-    private $host = "201.6.240.22";     // Host do Docker/Servidor
+    private $host = "localhost";        // Host do Docker/Servidor (localhost para desenvolvimento local)
     private $port = "5433";             // Porta exposta
     private $db   = "gnx_ads";          // Nome do novo banco
     private $user = "gnx_ads_user";     // Usuário dedicado
